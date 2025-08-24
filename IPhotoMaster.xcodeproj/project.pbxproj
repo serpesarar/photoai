@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		9F51B4BE2E5B9CEC00C2D41C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F51B49F2E5B9CE900C2D41C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F51B4A62E5B9CE900C2D41C;
+			remoteInfo = IPhotoMaster;
+		};
+		9F51B4C82E5B9CEC00C2D41C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F51B49F2E5B9CE900C2D41C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F51B4A62E5B9CE900C2D41C;
+			remoteInfo = IPhotoMaster;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9F51B4A72E5B9CE900C2D41C /* IPhotoMaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IPhotoMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F51B4BD2E5B9CEC00C2D41C /* IPhotoMasterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IPhotoMasterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F51B4C72E5B9CEC00C2D41C /* IPhotoMasterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IPhotoMasterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9F51B4CF2E5B9CEC00C2D41C /* Exceptions for "IPhotoMaster" folder in "IPhotoMaster" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9F51B4A62E5B9CE900C2D41C /* IPhotoMaster */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9F51B4A92E5B9CE900C2D41C /* IPhotoMaster */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9F51B4CF2E5B9CEC00C2D41C /* Exceptions for "IPhotoMaster" folder in "IPhotoMaster" target */,
+			);
+			path = IPhotoMaster;
+			sourceTree = "<group>";
+		};
+		9F51B4C02E5B9CEC00C2D41C /* IPhotoMasterTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IPhotoMasterTests;
+			sourceTree = "<group>";
+		};
+		9F51B4CA2E5B9CEC00C2D41C /* IPhotoMasterUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IPhotoMasterUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9F51B4A42E5B9CE900C2D41C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F51B4BA2E5B9CEC00C2D41C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F51B4C42E5B9CEC00C2D41C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9F51B49E2E5B9CE900C2D41C = {
+			isa = PBXGroup;
+			children = (
+				9F51B4A92E5B9CE900C2D41C /* IPhotoMaster */,
+				9F51B4C02E5B9CEC00C2D41C /* IPhotoMasterTests */,
+				9F51B4CA2E5B9CEC00C2D41C /* IPhotoMasterUITests */,
+				9F51B4A82E5B9CE900C2D41C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9F51B4A82E5B9CE900C2D41C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9F51B4A72E5B9CE900C2D41C /* IPhotoMaster.app */,
+				9F51B4BD2E5B9CEC00C2D41C /* IPhotoMasterTests.xctest */,
+				9F51B4C72E5B9CEC00C2D41C /* IPhotoMasterUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9F51B4A62E5B9CE900C2D41C /* IPhotoMaster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F51B4D02E5B9CEC00C2D41C /* Build configuration list for PBXNativeTarget "IPhotoMaster" */;
+			buildPhases = (
+				9F51B4A32E5B9CE900C2D41C /* Sources */,
+				9F51B4A42E5B9CE900C2D41C /* Frameworks */,
+				9F51B4A52E5B9CE900C2D41C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9F51B4A92E5B9CE900C2D41C /* IPhotoMaster */,
+			);
+			name = IPhotoMaster;
+			packageProductDependencies = (
+			);
+			productName = IPhotoMaster;
+			productReference = 9F51B4A72E5B9CE900C2D41C /* IPhotoMaster.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9F51B4BC2E5B9CEC00C2D41C /* IPhotoMasterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F51B4D52E5B9CEC00C2D41C /* Build configuration list for PBXNativeTarget "IPhotoMasterTests" */;
+			buildPhases = (
+				9F51B4B92E5B9CEC00C2D41C /* Sources */,
+				9F51B4BA2E5B9CEC00C2D41C /* Frameworks */,
+				9F51B4BB2E5B9CEC00C2D41C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9F51B4BF2E5B9CEC00C2D41C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9F51B4C02E5B9CEC00C2D41C /* IPhotoMasterTests */,
+			);
+			name = IPhotoMasterTests;
+			packageProductDependencies = (
+			);
+			productName = IPhotoMasterTests;
+			productReference = 9F51B4BD2E5B9CEC00C2D41C /* IPhotoMasterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9F51B4C62E5B9CEC00C2D41C /* IPhotoMasterUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F51B4D82E5B9CEC00C2D41C /* Build configuration list for PBXNativeTarget "IPhotoMasterUITests" */;
+			buildPhases = (
+				9F51B4C32E5B9CEC00C2D41C /* Sources */,
+				9F51B4C42E5B9CEC00C2D41C /* Frameworks */,
+				9F51B4C52E5B9CEC00C2D41C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9F51B4C92E5B9CEC00C2D41C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9F51B4CA2E5B9CEC00C2D41C /* IPhotoMasterUITests */,
+			);
+			name = IPhotoMasterUITests;
+			packageProductDependencies = (
+			);
+			productName = IPhotoMasterUITests;
+			productReference = 9F51B4C72E5B9CEC00C2D41C /* IPhotoMasterUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9F51B49F2E5B9CE900C2D41C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					9F51B4A62E5B9CE900C2D41C = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					9F51B4BC2E5B9CEC00C2D41C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9F51B4A62E5B9CE900C2D41C;
+					};
+					9F51B4C62E5B9CEC00C2D41C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9F51B4A62E5B9CE900C2D41C;
+					};
+				};
+			};
+			buildConfigurationList = 9F51B4A22E5B9CE900C2D41C /* Build configuration list for PBXProject "IPhotoMaster" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9F51B49E2E5B9CE900C2D41C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9F51B4A82E5B9CE900C2D41C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9F51B4A62E5B9CE900C2D41C /* IPhotoMaster */,
+				9F51B4BC2E5B9CEC00C2D41C /* IPhotoMasterTests */,
+				9F51B4C62E5B9CEC00C2D41C /* IPhotoMasterUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9F51B4A52E5B9CE900C2D41C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F51B4BB2E5B9CEC00C2D41C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F51B4C52E5B9CEC00C2D41C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9F51B4A32E5B9CE900C2D41C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F51B4B92E5B9CEC00C2D41C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F51B4C32E5B9CEC00C2D41C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9F51B4BF2E5B9CEC00C2D41C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F51B4A62E5B9CE900C2D41C /* IPhotoMaster */;
+			targetProxy = 9F51B4BE2E5B9CEC00C2D41C /* PBXContainerItemProxy */;
+		};
+		9F51B4C92E5B9CEC00C2D41C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F51B4A62E5B9CE900C2D41C /* IPhotoMaster */;
+			targetProxy = 9F51B4C82E5B9CEC00C2D41C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9F51B4D12E5B9CEC00C2D41C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IPhotoMaster/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.developer.aiphotomaster.IPhotoMaster;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9F51B4D22E5B9CEC00C2D41C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IPhotoMaster/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.developer.aiphotomaster.IPhotoMaster;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9F51B4D32E5B9CEC00C2D41C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9F51B4D42E5B9CEC00C2D41C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9F51B4D62E5B9CEC00C2D41C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.developer.aiphotomaster.IPhotoMasterTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IPhotoMaster.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IPhotoMaster";
+			};
+			name = Debug;
+		};
+		9F51B4D72E5B9CEC00C2D41C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.developer.aiphotomaster.IPhotoMasterTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IPhotoMaster.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IPhotoMaster";
+			};
+			name = Release;
+		};
+		9F51B4D92E5B9CEC00C2D41C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.developer.aiphotomaster.IPhotoMasterUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IPhotoMaster;
+			};
+			name = Debug;
+		};
+		9F51B4DA2E5B9CEC00C2D41C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.developer.aiphotomaster.IPhotoMasterUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IPhotoMaster;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9F51B4A22E5B9CE900C2D41C /* Build configuration list for PBXProject "IPhotoMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F51B4D32E5B9CEC00C2D41C /* Debug */,
+				9F51B4D42E5B9CEC00C2D41C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F51B4D02E5B9CEC00C2D41C /* Build configuration list for PBXNativeTarget "IPhotoMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F51B4D12E5B9CEC00C2D41C /* Debug */,
+				9F51B4D22E5B9CEC00C2D41C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F51B4D52E5B9CEC00C2D41C /* Build configuration list for PBXNativeTarget "IPhotoMasterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F51B4D62E5B9CEC00C2D41C /* Debug */,
+				9F51B4D72E5B9CEC00C2D41C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F51B4D82E5B9CEC00C2D41C /* Build configuration list for PBXNativeTarget "IPhotoMasterUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F51B4D92E5B9CEC00C2D41C /* Debug */,
+				9F51B4DA2E5B9CEC00C2D41C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9F51B49F2E5B9CE900C2D41C /* Project object */;
+}
