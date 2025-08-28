@@ -6,6 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9F51B4EE2E5BA30C00C2D41C /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F51B4ED2E5BA30C00C2D41C /* AVFoundation.framework */; };
+		9F51B4F02E5BA31700C2D41C /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F51B4EF2E5BA31700C2D41C /* Vision.framework */; };
+		9F51B4F22E5BA32000C2D41C /* CoreML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F51B4F12E5BA32000C2D41C /* CoreML.framework */; };
+		9F51B4F42E5BA32800C2D41C /* CoreImage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F51B4F32E5BA32800C2D41C /* CoreImage.framework */; };
+		9F51B4F62E5BA33000C2D41C /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F51B4F52E5BA33000C2D41C /* Metal.framework */; };
+		9F51B4F82E5BA33700C2D41C /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F51B4F72E5BA33700C2D41C /* MetalKit.framework */; };
+		9F51B4FA2E5BA33E00C2D41C /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F51B4F92E5BA33E00C2D41C /* Photos.framework */; };
+		9F51B55A2E5E55D000C2D41C /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9F51B5592E5E55D000C2D41C /* SnapKit */; };
+		9F51B55C2E5E568D00C2D41C /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 9F51B55B2E5E568D00C2D41C /* Alamofire */; };
+		9FB9C7622E5F74F40093385F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9FB9C7612E5F74F40093385F /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9F51B4BE2E5B9CEC00C2D41C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +40,15 @@
 		9F51B4A72E5B9CE900C2D41C /* IPhotoMaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IPhotoMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F51B4BD2E5B9CEC00C2D41C /* IPhotoMasterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IPhotoMasterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F51B4C72E5B9CEC00C2D41C /* IPhotoMasterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IPhotoMasterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F51B4E92E5BA2F100C2D41C /* opencv2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = opencv2.framework; path = ../../Downloads/opencv2.framework; sourceTree = "<group>"; };
+		9F51B4ED2E5BA30C00C2D41C /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		9F51B4EF2E5BA31700C2D41C /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		9F51B4F12E5BA32000C2D41C /* CoreML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreML.framework; path = System/Library/Frameworks/CoreML.framework; sourceTree = SDKROOT; };
+		9F51B4F32E5BA32800C2D41C /* CoreImage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreImage.framework; path = System/Library/Frameworks/CoreImage.framework; sourceTree = SDKROOT; };
+		9F51B4F52E5BA33000C2D41C /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		9F51B4F72E5BA33700C2D41C /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		9F51B4F92E5BA33E00C2D41C /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		9FB9C7612E5F74F40093385F /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -65,6 +87,15 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9F51B4F62E5BA33000C2D41C /* Metal.framework in Frameworks */,
+				9F51B4FA2E5BA33E00C2D41C /* Photos.framework in Frameworks */,
+				9F51B4F02E5BA31700C2D41C /* Vision.framework in Frameworks */,
+				9F51B4EE2E5BA30C00C2D41C /* AVFoundation.framework in Frameworks */,
+				9F51B55C2E5E568D00C2D41C /* Alamofire in Frameworks */,
+				9F51B4F42E5BA32800C2D41C /* CoreImage.framework in Frameworks */,
+				9F51B55A2E5E55D000C2D41C /* SnapKit in Frameworks */,
+				9F51B4F82E5BA33700C2D41C /* MetalKit.framework in Frameworks */,
+				9F51B4F22E5BA32000C2D41C /* CoreML.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,9 +119,11 @@
 		9F51B49E2E5B9CE900C2D41C = {
 			isa = PBXGroup;
 			children = (
+				9FB9C7612E5F74F40093385F /* Main.storyboard */,
 				9F51B4A92E5B9CE900C2D41C /* IPhotoMaster */,
 				9F51B4C02E5B9CEC00C2D41C /* IPhotoMasterTests */,
 				9F51B4CA2E5B9CEC00C2D41C /* IPhotoMasterUITests */,
+				9F51B4E82E5BA2F100C2D41C /* Frameworks */,
 				9F51B4A82E5B9CE900C2D41C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +136,21 @@
 				9F51B4C72E5B9CEC00C2D41C /* IPhotoMasterUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9F51B4E82E5BA2F100C2D41C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9F51B4F92E5BA33E00C2D41C /* Photos.framework */,
+				9F51B4F72E5BA33700C2D41C /* MetalKit.framework */,
+				9F51B4F52E5BA33000C2D41C /* Metal.framework */,
+				9F51B4F32E5BA32800C2D41C /* CoreImage.framework */,
+				9F51B4F12E5BA32000C2D41C /* CoreML.framework */,
+				9F51B4EF2E5BA31700C2D41C /* Vision.framework */,
+				9F51B4ED2E5BA30C00C2D41C /* AVFoundation.framework */,
+				9F51B4E92E5BA2F100C2D41C /* opencv2.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +173,8 @@
 			);
 			name = IPhotoMaster;
 			packageProductDependencies = (
+				9F51B5592E5E55D000C2D41C /* SnapKit */,
+				9F51B55B2E5E568D00C2D41C /* Alamofire */,
 			);
 			productName = IPhotoMaster;
 			productReference = 9F51B4A72E5B9CE900C2D41C /* IPhotoMaster.app */;
@@ -208,6 +258,10 @@
 			);
 			mainGroup = 9F51B49E2E5B9CE900C2D41C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9F51B5572E5E535400C2D41C /* XCRemoteSwiftPackageReference "Alamofire" */,
+				9F51B5582E5E536D00C2D41C /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9F51B4A82E5B9CE900C2D41C /* Products */;
 			projectDirPath = "";
@@ -225,6 +279,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9FB9C7622E5F74F40093385F /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -289,6 +344,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73TGRB9SM4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = IPhotoMaster/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -316,6 +372,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73TGRB9SM4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = IPhotoMaster/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -563,6 +620,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9F51B5572E5E535400C2D41C /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+		9F51B5582E5E536D00C2D41C /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9F51B5592E5E55D000C2D41C /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9F51B5582E5E536D00C2D41C /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+		9F51B55B2E5E568D00C2D41C /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9F51B5572E5E535400C2D41C /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9F51B49F2E5B9CE900C2D41C /* Project object */;
 }
