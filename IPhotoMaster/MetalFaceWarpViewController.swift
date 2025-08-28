@@ -6,6 +6,7 @@
 import UIKit
 import MetalKit
 import Vision
+import ImageIO
 import simd
 import SnapKit
 
@@ -153,32 +154,7 @@ final class FaceWarpRenderer: NSObject, MTKViewDelegate {
             return false
         }
 
-        // Setup vertex buffer
-        struct V { var pos: SIMD2<Float>; var uv: SIMD2<Float> }
-        let verts: [V] = [
-            V(pos: [-1, -1], uv: [0, 1]),
-            V(pos: [ 1, -1], uv: [1, 1]),
-            V(pos: [-1,  1], uv: [0, 0]),
-            V(pos: [ 1,  1], uv: [1, 0]),
-        ]
-        
-        guard let vertexBuffer = device.makeBuffer(bytes: verts,
-                                                  length: MemoryLayout<V>.stride * verts.count,
-                                                  options: .storageModeShared) else {
-            print("Vertex buffer oluşturulamadı")
-            return false
-        }
-        self.vertexBuffer = vertexBuffer
-
-        // Setup uniform buffer
-        guard let uniformBuffer = device.makeBuffer(length: MemoryLayout<Uniforms>.stride,
-                                                   options: .storageModeShared) else {
-            print("Uniform buffer oluşturulamadı")
-            return false
-        }
-        self.uniformBuffer = uniformBuffer
-
-        // Create texture and sampler
+        // Create texture and sampler first (need texture size for aspect-fit geometry)
         guard let texture = Self.makeTexture(from: image, device: device),
               let sampler = Self.makeSampler(device: device) else {
             print("Texture veya sampler oluşturulamadı")
@@ -186,7 +162,46 @@ final class FaceWarpRenderer: NSObject, MTKViewDelegate {
         }
         self.texture = texture
         self.sampler = sampler
-        
+
+        // Setup vertex buffer with aspect-fit quad (letterboxing where needed)
+        struct V { var pos: SIMD2<Float>; var uv: SIMD2<Float> }
+        let viewW = max(mtkView.bounds.width, 1)
+        let viewH = max(mtkView.bounds.height, 1)
+        let viewAspect = Float(viewW / viewH)
+        let texAspect = Float(texture.width) / Float(texture.height)
+        var sx: Float = 1.0
+        var sy: Float = 1.0
+        if texAspect > viewAspect {
+            // Image is wider than view: fit width, reduce height
+            sy = viewAspect / texAspect
+        } else {
+            // Image is taller than view: fit height, reduce width
+            sx = texAspect / viewAspect
+        }
+
+        let verts: [V] = [
+            V(pos: [-sx, -sy], uv: [0, 1]),
+            V(pos: [ sx, -sy], uv: [1, 1]),
+            V(pos: [-sx,  sy], uv: [0, 0]),
+            V(pos: [ sx,  sy], uv: [1, 0]),
+        ]
+
+        guard let vertexBuffer = device.makeBuffer(bytes: verts,
+                                                   length: MemoryLayout<V>.stride * verts.count,
+                                                   options: .storageModeShared) else {
+            print("Vertex buffer oluşturulamadı")
+            return false
+        }
+        self.vertexBuffer = vertexBuffer
+
+        // Setup uniform buffer
+        guard let uniformBuffer = device.makeBuffer(length: MemoryLayout<Uniforms>.stride,
+                                                    options: .storageModeShared) else {
+            print("Uniform buffer oluşturulamadı")
+            return false
+        }
+        self.uniformBuffer = uniformBuffer
+
         return true
     }
 
@@ -232,7 +247,33 @@ final class FaceWarpRenderer: NSObject, MTKViewDelegate {
         cmd.commit()
     }
 
-    func mtkView(_ view: MTKView, drawableSizeWillChange size: CGSize) { }
+    func mtkView(_ view: MTKView, drawableSizeWillChange size: CGSize) {
+        // Rebuild aspect-fit geometry when view size changes
+        guard let texture = self.texture else { return }
+        struct V { var pos: SIMD2<Float>; var uv: SIMD2<Float> }
+        let viewW = max(size.width, 1)
+        let viewH = max(size.height, 1)
+        let viewAspect = Float(viewW / viewH)
+        let texAspect = Float(texture.width) / Float(texture.height)
+        var sx: Float = 1.0
+        var sy: Float = 1.0
+        if texAspect > viewAspect {
+            sy = viewAspect / texAspect
+        } else {
+            sx = texAspect / viewAspect
+        }
+        let verts: [V] = [
+            V(pos: [-sx, -sy], uv: [0, 1]),
+            V(pos: [ sx, -sy], uv: [1, 1]),
+            V(pos: [-sx,  sy], uv: [0, 0]),
+            V(pos: [ sx,  sy], uv: [1, 0]),
+        ]
+        if let buf = device.makeBuffer(bytes: verts,
+                                       length: MemoryLayout<V>.stride * verts.count,
+                                       options: .storageModeShared) {
+            self.vertexBuffer = buf
+        }
+    }
 
     // MARK: - Helper Methods
     private static func makeSampler(device: MTLDevice) -> MTLSamplerState? {
@@ -645,6 +686,8 @@ final class MetalFaceWarpViewController: UIViewController {
             self.faceDetectionStatusLabel.textColor = .systemYellow
         }
         
+        // Ensure layout is applied so mtkView has correct bounds/aspect
+        self.view.layoutIfNeeded()
         guard let newRenderer = FaceWarpRenderer(mtkView: mtkView, image: image) else {
             print("❌ Renderer oluşturulamadı")
             self.faceDetectionStatusLabel.text = "❌ Hata"
@@ -681,7 +724,7 @@ final class MetalFaceWarpViewController: UIViewController {
         // Önceki debug view'ları temizle
         mtkView.subviews.forEach { $0.removeFromSuperview() }
         
-        // Her pinch noktası için marker ekle
+        // Her pinch noktası için marker ekle (aspect-fit içerik rect'i ile)
         for (index, pinch) in basePinches.enumerated() {
             let markerSize: CGFloat = 10
             let marker = UIView(frame: CGRect(x: 0, y: 0, width: markerSize, height: markerSize))
@@ -699,10 +742,10 @@ final class MetalFaceWarpViewController: UIViewController {
             marker.layer.cornerRadius = markerSize/2
             marker.alpha = 0.7
             
-            // Koordinatları MTKView boyutuna göre hesapla
-            let x = CGFloat(pinch.center.x) * mtkView.bounds.width
-            let y = CGFloat(1.0 - pinch.center.y) * mtkView.bounds.height
-            
+            // MTKView içindeki aspect-fit içerik rect'i
+            let contentRect = self.currentContentRect()
+            let x = contentRect.origin.x + CGFloat(pinch.center.x) * contentRect.width
+            let y = contentRect.origin.y + CGFloat(pinch.center.y) * contentRect.height
             marker.center = CGPoint(x: x, y: y)
             mtkView.addSubview(marker)
             
@@ -749,7 +792,9 @@ final class MetalFaceWarpViewController: UIViewController {
         
         req.revision = VNDetectFaceLandmarksRequestRevision3
         
-        let handler = VNImageRequestHandler(cgImage: cg, orientation: .up, options: [:])
+        // Use correct image orientation
+        let cgOri = self.cgImageOrientation(from: image.imageOrientation)
+        let handler = VNImageRequestHandler(cgImage: cg, orientation: cgOri, options: [:])
         DispatchQueue.global(qos: .userInitiated).async {
             do {
                 try handler.perform([req])
@@ -923,7 +968,41 @@ final class MetalFaceWarpViewController: UIViewController {
     
     // MARK: - Helper Methods
     private func norm(_ p: CGPoint, imageSize: CGSize) -> SIMD2<Float> {
-        return SIMD2(Float(p.x / imageSize.width), Float(1.0 - p.y / imageSize.height))
+        // Top-left origin to match vertex UVs and fragment sampling
+        return SIMD2(Float(p.x / imageSize.width), Float(p.y / imageSize.height))
+    }
+
+    // MTKView içinde görüntünün gerçekten çizildiği rect (aspect-fit)
+    private func currentContentRect() -> CGRect {
+        let viewSize = mtkView.bounds.size
+        let viewAspect = max(viewSize.width, 1) / max(viewSize.height, 1)
+        let imgSize = originalImage?.size ?? .zero
+        guard imgSize.width > 0, imgSize.height > 0 else { return mtkView.bounds }
+        let texAspect = imgSize.width / imgSize.height
+        var drawSize = CGSize(width: viewSize.width, height: viewSize.height)
+        if texAspect > viewAspect {
+            drawSize.height = viewSize.width / texAspect
+        } else {
+            drawSize.width = viewSize.height * texAspect
+        }
+        let origin = CGPoint(x: (viewSize.width - drawSize.width) * 0.5,
+                             y: (viewSize.height - drawSize.height) * 0.5)
+        return CGRect(origin: origin, size: drawSize)
+    }
+
+    // UIImage.Orientation -> CGImagePropertyOrientation
+    private func cgImageOrientation(from uiOri: UIImage.Orientation) -> CGImagePropertyOrientation {
+        switch uiOri {
+        case .up: return .up
+        case .down: return .down
+        case .left: return .left
+        case .right: return .right
+        case .upMirrored: return .upMirrored
+        case .downMirrored: return .downMirrored
+        case .leftMirrored: return .leftMirrored
+        case .rightMirrored: return .rightMirrored
+        @unknown default: return .up
+        }
     }
     
     private func imagePoint(from point: CGPoint, face: VNFaceObservation, imageSize: CGSize) -> CGPoint {
